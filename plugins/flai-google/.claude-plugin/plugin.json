@@ -1,8 +1,19 @@
 {
   "name": "flai-google",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Free, open-source Google Analytics and Google Ads analysis.",
   "author": {
     "name": "FlaiData"
-  }
+  },
+  "privacyPolicyUrl": "https://github.com/FlaiData/google-analytics-ads-ai/blob/main/plugins/flai-google/PRIVACY.md",
+  "supportUrl": "https://github.com/FlaiData/google-analytics-ads-ai/issues",
+  "homepage": "https://github.com/FlaiData/google-analytics-ads-ai",
+  "repository": "https://github.com/FlaiData/google-analytics-ads-ai",
+  "documentationUrl": "https://github.com/FlaiData/google-analytics-ads-ai/blob/main/docs/MCP_SETUP.md",
+  "keywords": [
+    "google-analytics",
+    "google-ads",
+    "analytics",
+    "reporting"
+  ]
 }
