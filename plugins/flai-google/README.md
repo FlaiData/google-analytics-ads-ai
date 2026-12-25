@@ -1,8 +1,47 @@
-# FlaiData Google Analytics & Ads — free and open source
+# 📊 Flai Google | Google Analytics 4 & Google Ads for Claude
 
-Ask your local Codex or Claude Code assistant questions about your Google Analytics 4 and Google Ads data. The plugin supplies read-only Google MCP connections and a reporting skill. The plugin is free; third-party AI plans, Google services, access requirements, and quotas may apply. You use your own Google identities and credentials. Your data stays subject to your chosen services' policies.
+**Open-source marketing analytics · Read-only MCP · By FlaiData**
 
-[Privacy policy](https://github.com/FlaiData/google-analytics-ads-ai/blob/main/plugins/flai-google/PRIVACY.md) · [Support](https://github.com/FlaiData/google-analytics-ads-ai/issues)
+Flai Google connects your Google Analytics 4 (GA4) and Google Ads accounts to Claude Code and compatible local AI agents. Ask questions about campaign performance, ad spend, traffic, landing pages, and conversions using the Google accounts you already have access to.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## 🔹 What you can analyze
+
+- **Google Ads** — compare spend, clicks, CPC and conversions by campaign or reporting period.
+- **Google Analytics 4** — examine sessions, traffic sources, landing page performance and key events.
+- **Cross-platform reporting** — compare paid-search performance in Ads with sessions and key events in GA4. Keep each platform’s attribution and conversion definitions visible.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## ⚙️ How it works
+
+| Component | What it does |
+| --- | --- |
+| `analytics` MCP server | Reads available GA4 properties and runs analytics reports |
+| `ads` MCP server | Lists accessible Ads accounts and runs read-only queries |
+| `google-reporting` skill | Guides account selection, date comparisons and interpretation of results |
+
+The Google MCP servers run locally using credentials you configure. Setup requires Python 3.11+, Google API access, and permission to read the relevant properties or accounts. The documented setup supports macOS and Linux. Claude’s web interface cannot start the local MCP servers.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## 🧭 Developer and project engineering
+
+**FlaiData · Developer.** FlaiData builds open-source tools that bring marketing data into the AI workspace. Flai Google gives analysts, performance marketers and teams a way to investigate campaign results with the Google access they already control.
+
+**Project engineer · MCP integration and reporting.** The project engineer built the local integration around two separate Google connections and turned reporting habits into a reusable skill: verify the account, compare complete periods of equal length, and keep Ads conversions distinct from GA4 key events. That discipline matters most when both platforms seem to tell different stories about the same campaign.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## ℹ️ Access and limitations
+
+- The plugin exposes read-only reporting tools. It does not edit campaigns, bids or budgets.
+- Google controls account access and API quotas. The Google Ads OAuth scope can allow writes outside this plugin.
+- Google and your AI client process data under their own policies. FlaiData does not operate a hosted proxy for this plugin.
+- The plugin is free and open source. AI subscriptions and third-party service requirements may apply.
+
+[Claude Directory](https://claude.ai/plugins/id/40ea8484-a5d7-4229-bc8b-a0a93047ecbc%40anthropic-plugin-directory) · [Privacy policy](https://github.com/FlaiData/google-analytics-ads-ai/blob/main/plugins/flai-google/PRIVACY.md) · [Support](https://github.com/FlaiData/google-analytics-ads-ai/issues)
 
 ## Set up Google access
 

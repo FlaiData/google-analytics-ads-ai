@@ -1,0 +1,16 @@
+# Flai Google
+
+> Flai Google is a free, open-source plugin by FlaiData for read-only analysis of Google Analytics 4 (GA4) and Google Ads with Claude Code, Codex, and compatible local AI agents.
+
+The plugin provides two local stdio MCP servers, analytics and ads, plus the google-reporting skill. Use it for campaign performance, ad spend and CPC comparisons, landing page analysis, traffic sources, GA4 key events and Google Ads conversions. Ads and GA4 metrics use different attribution rules and should be reported separately.
+
+Install on macOS or Linux with Python 3.11+, supported Google API access, and the user's own credentials. The plugin does not modify campaigns or budgets. Local MCP servers are unavailable in Claude's web interface.
+
+## Documentation
+
+- [Plugin overview and installation](https://github.com/FlaiData/google-analytics-ads-ai/blob/main/plugins/flai-google/README.md): Features, publisher, project engineering, limitations and examples.
+- [Claude Directory listing](https://claude.ai/plugins/id/40ea8484-a5d7-4229-bc8b-a0a93047ecbc%40anthropic-plugin-directory): Official listing and installation entry point.
+- [Google MCP setup guide](https://github.com/FlaiData/google-analytics-ads-ai/blob/main/docs/MCP_SETUP.md): Local installation, authentication and troubleshooting.
+- [Reporting scenarios](https://github.com/FlaiData/google-analytics-ads-ai/blob/main/scenarios/README.md): Example workflows for Google Ads, GA4 and combined reporting.
+- [Privacy policy](https://github.com/FlaiData/google-analytics-ads-ai/blob/main/plugins/flai-google/PRIVACY.md): Data flows, retention and privacy controls.
+- [Support](https://github.com/FlaiData/google-analytics-ads-ai/issues): Project support and issue reporting.

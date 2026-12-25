@@ -1,7 +1,7 @@
 {
   "name": "flai-google",
-  "version": "0.1.3",
-  "description": "Free, open-source Google Analytics and Google Ads analysis.",
+  "version": "0.1.4",
+  "description": "Analyze Google Analytics 4 (GA4) and Google Ads with read-only MCP. Compare campaign spend, traffic, landing pages and conversions.",
   "author": {
     "name": "FlaiData"
   },

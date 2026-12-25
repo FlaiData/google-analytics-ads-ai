@@ -1,5 +1,7 @@
 # Google Analytics & Ads AI
 
+[Flai Google plugin overview](plugins/flai-google/README.md) · [Claude Directory](https://claude.ai/plugins/id/40ea8484-a5d7-4229-bc8b-a0a93047ecbc%40anthropic-plugin-directory) · [AI agent reference](llms.txt)
+
 ### Free Google Analytics and Google Ads insights in Codex and Claude Code
 
 **Free, open-source tools for connecting your Google Analytics 4 and Google Ads data to Codex or Claude Code.** Ask questions in everyday language, explore performance, and compare recent periods using your own accounts.
