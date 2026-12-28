@@ -7,7 +7,7 @@
     {
       "name": "flai-google",
       "source": "./plugins/flai-google",
-      "description": "Free Google Analytics and Google Ads analysis"
+      "description": "Free Google Ads and GA4 analysis: wasted spend, search terms and key event checks"
     }
   ],
   "description": "Free, open-source Google Analytics and Google Ads tools by FlaiData"

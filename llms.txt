@@ -2,7 +2,7 @@
 
 > Flai Google is a free, open-source plugin by FlaiData for read-only analysis of Google Analytics 4 (GA4) and Google Ads with Claude Code, Codex, and compatible local AI agents.
 
-The plugin provides two local stdio MCP servers, analytics and ads, plus the google-reporting skill. Use it for campaign performance, ad spend and CPC comparisons, landing page analysis, traffic sources, GA4 key events and Google Ads conversions. Ads and GA4 metrics use different attribution rules and should be reported separately.
+The plugin provides two local stdio MCP servers, analytics and ads, plus three skills: google-reporting, google-ads-wasted-spend (search terms, wasted spend and negative keyword drafts for Search and Performance Max) and ga4-key-event-check (GA4 key event setup and broken tracking). Use it for campaign performance, ad spend and CPC comparisons, landing page analysis, traffic sources, GA4 key events and Google Ads conversions. Ads and GA4 metrics use different attribution rules and should be reported separately.
 
 Install on macOS or Linux with Python 3.11+, supported Google API access, and the user's own credentials. The plugin does not modify campaigns or budgets. Local MCP servers are unavailable in Claude's web interface.
 

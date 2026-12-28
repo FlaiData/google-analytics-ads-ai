@@ -1,7 +1,7 @@
 {
   "name": "flai-google",
-  "version": "0.1.4",
-  "description": "Analyze Google Analytics 4 (GA4) and Google Ads with read-only MCP. Compare campaign spend, traffic, landing pages and conversions.",
+  "version": "0.2.0",
+  "description": "Read-only Google Ads and Google Analytics 4 (GA4) analysis with skills for wasted spend, search terms, negative keywords, key event checks, landing pages and conversions.",
   "author": {
     "name": "FlaiData"
   },
@@ -13,6 +13,10 @@
   "keywords": [
     "google-analytics",
     "google-ads",
+    "ga4",
+    "wasted-spend",
+    "negative-keywords",
+    "conversion-tracking",
     "analytics",
     "reporting"
   ]

@@ -10,6 +10,8 @@ Flai Google connects your Google Analytics 4 (GA4) and Google Ads accounts to Cl
 
 - **Google Ads** — compare spend, clicks, CPC and conversions by campaign or reporting period.
 - **Google Analytics 4** — examine sessions, traffic sources, landing page performance and key events.
+- **Wasted spend and search terms** — find Search and Performance Max queries that cost money without converting, and draft negative keywords to apply yourself.
+- **GA4 key event check** — see which key events are defined, which stopped firing and what to verify before trusting the numbers.
 - **Cross-platform reporting** — compare paid-search performance in Ads with sessions and key events in GA4. Keep each platform’s attribution and conversion definitions visible.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -21,6 +23,8 @@ Flai Google connects your Google Analytics 4 (GA4) and Google Ads accounts to Cl
 | `analytics` MCP server | Reads available GA4 properties and runs analytics reports |
 | `ads` MCP server | Lists accessible Ads accounts and runs read-only queries |
 | `google-reporting` skill | Guides account selection, date comparisons and interpretation of results |
+| `google-ads-wasted-spend` skill | Reviews search terms and keywords, separates proven waste from too little data, drafts negative keywords |
+| `ga4-key-event-check` skill | Checks key event setup and recent volume, and lists what to verify |
 
 The Google MCP servers run locally using credentials you configure. Setup requires Python 3.11+, Google API access, and permission to read the relevant properties or accounts. The documented setup supports macOS and Linux. Claude’s web interface cannot start the local MCP servers.
 
@@ -79,6 +83,8 @@ Restart Claude Code and use `/mcp` to check both connections. To update, run `cl
 ## Try it
 
 Ask: “Show the Google Ads campaigns I can access, then compare the last three full days against the preceding three full days.” Check the chosen account, dates, time zone and currency. Also ask: “Compare landing page traffic and conversion events in GA4 over the last seven full days.” For a combined comparison, ask: “Compare Google Ads spend and conversions with GA4 paid-search sessions and key events over the last seven complete days, and explain any differences in attribution.” Data interpretations and attribution differ between platforms.
+
+For the focused checks, ask: “Find wasted spend in my Google Ads search terms and suggest negative keywords,” or “Check my GA4 key events: did any tracking break in the last 28 days?” Negative keywords are suggested as text; you add them in Google Ads.
 
 The plugin does not change advertising campaigns or budgets and does not create scheduled Slack reports. The repository's separate GA4 Slack reporter is optional and requires its own setup and an always-on machine. A successful plugin install does not mean that Google's API or account permissions have been granted. No client credentials are included. This independent project is not endorsed by Google, OpenAI or Anthropic.
 

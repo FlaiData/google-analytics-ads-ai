@@ -14,6 +14,8 @@ The project itself is free and open source. Google Cloud, Google Ads, your AI pr
 
 ## What can I ask?
 
+- “Find wasted spend in my Google Ads search terms and draft negative keywords.”
+- “Did any GA4 key event stop firing in the last 28 days?”
 - “Which landing pages received the most sessions in the last seven complete days?”
 - “Show active Google Ads campaigns and compare the last 3 and 7 complete days with the preceding equivalent periods.”
 - “Compare Google Ads performance with GA4 landing-page traffic and explain differences in attribution.”

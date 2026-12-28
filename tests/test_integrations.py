@@ -1,6 +1,7 @@
 import json
 import os
 from pathlib import Path
+import re
 import stat
 import tempfile
 import unittest
@@ -158,6 +159,43 @@ class TLSDiagnosticTests(LaunchTests):
         self.assertNotIn('GOOGLE_APPLICATION_CREDENTIALS', env)
         self.assertNotIn('GOOGLE_ADS_DEVELOPER_TOKEN', env)
         self.assertNotIn('GOOGLE_ADS_LOGIN_CUSTOMER_ID', env)
+
+
+class SkillTests(unittest.TestCase):
+    """Skills must load, name only shipped read-only tools and be listed in the plugin README."""
+    plugin = Path(__file__).resolve().parents[1]/'plugins/flai-google'
+    read_only = {
+        'customers_list_accessible_customers', 'metadata_get_resource_metadata', 'search_search',
+        'get_account_summaries', 'get_property_details', 'get_custom_dimensions_and_metrics',
+        'list_google_ads_links', 'list_key_events', 'list_property_annotations', 'run_report',
+        'run_funnel_report', 'run_conversions_report', 'run_realtime_report',
+    }
+
+    def skills(self):
+        found = sorted(self.plugin.glob('skills/*/SKILL.md'))
+        self.assertGreaterEqual(len(found), 3)
+        return found
+
+    def test_frontmatter_matches_directory_and_fits_limits(self):
+        for path in self.skills():
+            with self.subTest(skill=path.parent.name):
+                _, frontmatter, body = path.read_text(encoding='utf-8').split('---\n', 2)
+                fields = dict(line.split(': ', 1) for line in frontmatter.strip().splitlines())
+                self.assertEqual(fields['name'], path.parent.name)
+                self.assertTrue(20 <= len(fields['description']) <= 1024)
+                self.assertNotIn(': ', fields['description'])
+                self.assertTrue(body.strip())
+
+    def test_skills_reference_only_read_only_tools(self):
+        tool = re.compile(r'`((?:get|list|run|create|update|delete|mutate|add|remove|set|customers|metadata|search(?=_search`)|labels|assets)_[a-z_]+)`')
+        for path in self.skills():
+            with self.subTest(skill=path.parent.name):
+                self.assertLessEqual(set(tool.findall(path.read_text(encoding='utf-8'))), self.read_only)
+
+    def test_readme_lists_every_skill(self):
+        readme = (self.plugin/'README.md').read_text(encoding='utf-8')
+        for path in self.skills():
+            self.assertIn(f'`{path.parent.name}`', readme)
 
 
 class PluginSyncTests(unittest.TestCase):
