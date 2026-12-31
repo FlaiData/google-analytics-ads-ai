@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "flai-google",
-  "version": "0.2.0",
-  "description": "Free, open-source Google Ads and Google Analytics 4 (GA4) analysis: wasted spend, search terms and key event checks.",
+  "version": "0.3.0",
+  "description": "Free, open-source Google Ads and Google Analytics 4 (GA4) analysis: account audit, wasted spend, search terms and key event checks.",
   "author": {
     "name": "FlaiData"
   },
@@ -12,7 +12,7 @@
       "interface": {
         "displayName": "FlaiData Google Insights",
         "shortDescription": "Free Google data insights",
-        "longDescription": "Connect your own Google Analytics 4 and Google Ads accounts for read-only analysis, including wasted spend and search term review and GA4 key event checks. Free and open source; third-party services and API access requirements may apply.",
+        "longDescription": "Connect your own Google Analytics 4 and Google Ads accounts for read-only analysis, including a Google Ads account audit, wasted spend and search term review and GA4 key event checks. Free and open source; third-party services and API access requirements may apply.",
         "developerName": "FlaiData",
         "category": "Productivity",
         "capabilities": [

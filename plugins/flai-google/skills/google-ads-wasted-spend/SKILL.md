@@ -16,7 +16,7 @@ Find search terms and keywords that cost money without producing the result the 
 
 ## 2. Check that conversions can be trusted
 
-Query `conversion_action` for `name`, `status`, `category`, `primary_for_goal` and `counting_type`. Then check account totals. If no primary conversion action is enabled, or the window has zero conversions for the whole account, stop calling anything waste: report a measurement problem and list spend by term for information only.
+Query `conversion_action` for `name`, `status`, `category`, `primary_for_goal` and `counting_type`. When `customer.conversion_tracking_setting.google_ads_conversion_customer` names a manager account, query the actions there; if it cannot be read, say the actions were not checked. Then check account totals. If no primary conversion action is enabled, or the window has zero conversions for the whole account, stop calling anything waste: report a measurement problem and list spend by term for information only.
 
 ## 3. Pull the data
 
